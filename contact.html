@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Travel OS — partner with us or get support. WhatsApp +91 90053 90700.">
+  <title>Contact | Travel OS</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="images/logo.png" type="image/png">
+  <link rel="stylesheet" href="css/premium.css">
+</head>
+<body>
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <img src="images/logo.png" alt="Travel OS Logo">
+        <span class="logo-text">Travel <span>OS</span></span>
+      </a>
+      <nav class="nav" id="nav">
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="services.html">Services</a>
+          <a href="platform.html">Platform</a>
+          <a href="join.html">Join as Agency</a>
+          <a href="contact.html" class="active">Contact</a>
+        </div>
+        <div class="nav-cta">
+          <a href="https://wa.me/919005390700?text=Hi%20Travel%20OS%2C%20I%20want%20to%20join%20as%20a%20travel%20agency" class="btn btn-primary" target="_blank">
+            <i class="fab fa-whatsapp"></i> Enquire Now
+          </a>
+        </div>
+        <div class="mobile-toggle" id="mobileToggle">
+          <span></span><span></span><span></span>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a> <span>/</span> <span>Contact</span>
+      </div>
+      <h1>Get in Touch</h1>
+      <p>Questions about joining, demos or support? We’re here to help travel agencies succeed.</p>
+    </div>
+  </section>
+
+  <section class="section contact-section">
+    <div class="container">
+      <div class="contact-grid fade-up">
+        <div class="contact-info">
+          <h3>Let’s talk</h3>
+          <p>Whether you want to join as a partner agency, request a demo, or need support — the fastest way is WhatsApp. You can also use the form and we’ll get back to you.</p>
+          
+          <div class="contact-item">
+            <i class="fab fa-whatsapp"></i>
+            <div>
+              <h4>WhatsApp (Preferred)</h4>
+              <a href="https://wa.me/919005390700" target="_blank">+91 90053 90700</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-envelope"></i>
+            <div>
+              <h4>Email</h4>
+              <a href="mailto:partners@travelos.com">partners@travelos.com</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-clock"></i>
+            <div>
+              <h4>Response Time</h4>
+              <span>Usually within a few hours on business days. WhatsApp is fastest.</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+              <h4>Serving</h4>
+              <span>Travel agencies across India</span>
+            </div>
+          </div>
+
+          <div style="margin-top:32px;">
+            <a href="https://wa.me/919005390700?text=Hi%20Travel%20OS%2C%20I%20have%20a%20query" class="btn btn-whatsapp" target="_blank">
+              <i class="fab fa-whatsapp"></i> Open WhatsApp Chat
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-form">
+          <h3 style="margin-bottom:8px;font-size:1.4rem;">Send a Message</h3>
+          <p style="color:var(--text-light);margin-bottom:24px;font-size:0.95rem;">We’ll reply via email or WhatsApp as preferred.</p>
+          <form id="contactForm" onsubmit="return handleContactForm(event)">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Your Name *</label>
+                <input type="text" id="name" name="name" required placeholder="Full name">
+              </div>
+              <div class="form-group">
+                <label for="cphone">Phone / WhatsApp *</label>
+                <input type="tel" id="cphone" name="phone" required placeholder="+91 90000 00000">
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="cemail">Email *</label>
+              <input type="email" id="cemail" name="email" required placeholder="you@example.com">
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <select id="subject" name="subject">
+                <option value="join">Join as Travel Agency</option>
+                <option value="demo">Request a Demo</option>
+                <option value="support">Support / Existing Partner</option>
+                <option value="other">Other Enquiry</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="cmessage">Message *</label>
+              <textarea id="cmessage" name="message" required placeholder="How can we help you?"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">
+              <i class="fas fa-paper-plane"></i> Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quick Links -->
+  <section class="section features">
+    <div class="container">
+      <div class="text-center fade-up">
+        <span class="section-label">Quick Actions</span>
+        <h2 class="section-title">What would you like to <span>do?</span></h2>
+      </div>
+      <div class="features-grid">
+        <a href="join.html" class="feature-card fade-up" style="text-decoration:none;color:inherit;">
+          <div class="feature-icon"><i class="fas fa-handshake"></i></div>
+          <h3>Join as Agency</h3>
+          <p>Start your partnership enquiry and grow with Travel OS.</p>
+        </a>
+        <a href="platform.html" class="feature-card fade-up" style="text-decoration:none;color:inherit;">
+          <div class="feature-icon"><i class="fas fa-desktop"></i></div>
+          <h3>Explore Platform</h3>
+          <p>See the features that power modern travel agencies.</p>
+        </a>
+        <a href="https://wa.me/919005390700?text=Hi%20Travel%20OS%2C%20I%20want%20a%20demo" class="feature-card fade-up" style="text-decoration:none;color:inherit;" target="_blank">
+          <div class="feature-icon"><i class="fas fa-play-circle"></i></div>
+          <h3>Request Demo</h3>
+          <p>Chat with us on WhatsApp to schedule a live walkthrough.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section px "><div class="container"><div class="px-title rv2"><h2>Common questions</h2><p>Before you book.</p></div><div class="px-faq"><details class="rv2"><summary>How do I book?</summary><p>Tap Book now and send the message. The booking is confirmed only when our team confirms it.</p></details><details class="rv2"><summary>What is the price?</summary><p>It depends on dates, travellers and stay. Ask us for a quote.</p></details><details class="rv2"><summary>Can agencies partner with you?</summary><p>Yes. Fill the form on the Join as Agency page.</p></details></div></div></section>
+<footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <img src="images/logo.png" alt="Travel OS">
+            <span class="logo-text">Travel <span>OS</span></span>
+          </a>
+          <p>Reimagine the experience. The world, within reach. Premium platform for modern travel agencies.</p>
+          <div class="social-links">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#"><i class="fab fa-x-twitter"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="platform.html">Platform</a></li>
+            <li><a href="join.html">Join as Agency</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Platform</h4>
+          <ul>
+            <li><a href="platform.html">Features</a></li>
+            <li><a href="platform.html#analytics">Analytics</a></li>
+            <li><a href="platform.html#mobile">Mobile App</a></li>
+            <li><a href="join.html">Pricing & Plans</a></li>
+            <li><a href="contact.html">Support</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Get in Touch</h4>
+          <div class="footer-contact-item">
+            <i class="fab fa-whatsapp"></i>
+            <a href="https://wa.me/919005390700" target="_blank">+91 90053 90700</a>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fas fa-envelope"></i>
+            <a href="mailto:partners@travelos.com">partners@travelos.com</a>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>India · Serving Agencies Nationwide</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Travel OS. All rights reserved. Reimagine the Experience.</p>
+        <p><a href="#">Privacy Policy</a> · <a href="#">Terms of Service</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/919005390700?text=Hi%20Travel%20OS%2C%20I%20want%20to%20join%20as%20a%20travel%20agency" class="whatsapp-float" target="_blank" aria-label="WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <script src="js/main.js"></script>
+<script src="js/premium.js"></script>
+</body>
+</html>

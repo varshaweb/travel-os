@@ -1,0 +1,23 @@
+
+.header{background:rgba(6,20,48,.88)!important;backdrop-filter:blur(16px);border-bottom:1px solid #d4a01766}
+.header .logo-text,.header .nav-links a{color:#fff}.header .logo-text span,.header .nav-links a.active,.header .nav-links a:hover{color:#f0c14b}.mobile-toggle span{background:#fff!important}
+.header .logo img{background:#fff;border-radius:50%;padding:3px;width:58px;height:58px;object-fit:contain;box-shadow:0 0 0 2px #d4a017,0 0 22px #d4a01766}
+.hero{overflow:hidden}.hero-bg{animation:pxzoom 18s ease-in-out infinite alternate}.hero .container{position:relative}
+.px-orbit{position:absolute;right:20px;top:50%;width:400px;height:400px;margin-top:-200px;border:1px dashed #f0c14b88;border-radius:50%;z-index:2}
+.px-disc{position:absolute;inset:55px;background:#fff;border-radius:50%;box-shadow:0 0 70px #f0c14b66;display:grid;place-items:center;animation:pxfloat 6s ease-in-out infinite}.px-disc img{width:82%}
+.px-orbit span{position:absolute;inset:0;animation:pxspin 14s linear infinite;color:#f0c14b;font-size:28px}.px-orbit span i{position:absolute;top:-14px;left:50%}
+.px-orbit b{position:absolute;background:#fff;color:#063a6b;padding:8px 16px;border-radius:30px;box-shadow:0 10px 30px #0005;animation:pxfloat 5s ease-in-out infinite}.px-orbit b:nth-of-type(1){left:-10px;top:60px}.px-orbit b:nth-of-type(2){right:0;top:120px;animation-delay:1s}.px-orbit b:nth-of-type(3){left:40px;bottom:10px;animation-delay:2s}
+@media(max-width:1100px){.px-orbit{position:relative;right:auto;top:auto;margin:20px auto 40px;width:280px;height:280px}.px-disc{inset:40px}}
+.px-title{text-align:center;margin-bottom:44px}.px-title h2{font:700 clamp(2rem,4vw,3rem)/1.2 'Playfair Display',serif}.px-title p{opacity:.75}
+.px-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:28px}.px-card{background:#fff;color:#1f2937;border-radius:24px;overflow:hidden;box-shadow:0 18px 50px #0a4d8c1f;display:flex;flex-direction:column}
+.px-img{overflow:hidden}.px-img img{display:block;width:100%;height:340px;object-fit:cover;transition:transform .8s}.px-card:hover img{transform:scale(1.08)}.px-body{padding:22px}.px-body>i{color:#b8860b;font-size:24px}.px-body h3{font-family:'Playfair Display',serif;margin:8px 0}
+.px-book{display:block;text-align:center;margin-top:18px;padding:13px;border-radius:40px;font-weight:700;color:#061430;background:linear-gradient(110deg,#b8860b,#f6d477,#b8860b);background-size:220%;transition:.5s}.px-book:hover{background-position:100%;transform:translateY(-3px);box-shadow:0 12px 28px #b8860b66}
+.px-dark{background:linear-gradient(135deg,#061430,#0a4d8c);color:#fff}.px-dark h2{color:#fff}.px-dest{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}.px-dest a{padding:26px;border:1px solid #f0c14b55;border-radius:18px;color:#fff;font-weight:700;text-align:center;transition:.3s}.px-dest a:hover{background:#f0c14b;color:#061430;transform:translateY(-6px)}.px-dest i{display:block;font-size:26px;margin-bottom:8px}
+.px-faq{max-width:780px;margin:auto}.px-faq details{padding:18px 0;border-bottom:1px solid #cbd5e1}.px-faq summary{font-weight:700;cursor:pointer}
+.px-strip{overflow:hidden;background:#f0c14b;color:#061430;font-weight:700;padding:16px 0}.px-strip div{display:flex;width:max-content;animation:pxrun 40s linear infinite}.px-strip span{padding:0 30px;white-space:nowrap}
+.btn{position:relative;overflow:hidden}.btn::after{content:'';position:absolute;top:0;left:-80%;width:40%;height:100%;background:#fff5;transform:skewX(-25deg);transition:.6s}.btn:hover::after{left:140%}
+.js .rv2{opacity:0;translate:0 30px;transition:opacity .7s,translate .7s}.js .rv2.in{opacity:1;translate:0 0}
+@media(min-width:769px) and (max-width:1150px){.header .nav-links{gap:12px;font-size:.85rem}.header .nav-cta{display:none}}
+@media(max-width:768px){.nav-links{background:#061430!important}.px-img img{height:300px}}
+@keyframes pxzoom{to{transform:scale(1.12)}}@keyframes pxfloat{50%{translate:0 -12px}}@keyframes pxspin{to{rotate:360deg}}@keyframes pxrun{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
